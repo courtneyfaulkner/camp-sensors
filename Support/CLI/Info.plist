@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key>
+	<string>com.camp-sensors.cli</string>
+	<key>CFBundleName</key>
+	<string>camp-sensors</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Camp Sensors listens for your SwitchBot Outdoor Meters' broadcasts to show their temperature and humidity.</string>
+</dict>
+</plist>

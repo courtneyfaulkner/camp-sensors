@@ -1,0 +1,8 @@
+{
+  "meter": "AA:BB:CC:DD:1F:11",
+  "capturedAt": "2026-10-08T22:07:45Z",
+  "manufacturerData": "6909aabbccdd1f1135020395b500",
+  "serviceDataFD3D": "770064",
+  "display": { "temperatureC": 21.3, "humidityPercent": 53, "batteryPercent": 100 },
+  "note": "W3400010 broadcast. Address bytes are a sample, not a particular meter. Temperature, humidity, and battery are the decoded values and have not been checked against a meter LCD."
+}

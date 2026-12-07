@@ -1,0 +1,44 @@
+schema: spec-driven
+
+context: |
+  Native macOS app and camp-sensors CLI, both Swift 6 (macOS 14+, strict concurrency).
+  One Swift package builds both. Do not add XcodeGen or a hand-maintained Xcode project.
+  Builds need the Swift 6 Command Line Tools. Running tests needs Xcode 16 or later,
+  because the Command Line Tools include neither Swift Testing nor XCTest.
+  Logic that can be tested without hardware lives in CampSensorsCore, which imports
+  Foundation only. CoreBluetooth stays in CampSensorsBluetooth. The app and CLI are thin.
+  The app and CLI share ~/Library/Application Support/CampSensors/settings.json.
+  The app is not sandboxed. Tests use Swift Testing. Code must pass swift format lint --strict.
+  Devices are read from broadcasts only. Nothing connects to a peripheral.
+  CLI output is JSON: succinct by default, verbose with --verbose, schemaVersion 1.
+
+# Project context (optional)
+# Add only constraints that should guide OpenSpec artifacts and workflows.
+# Include constraints an agent cannot infer by reading the code.
+# Keep general project documentation and discoverable codebase facts out.
+# Example:
+#   context: |
+#     Designs and tasks must cover Windows, macOS, and Linux
+#     Write all artifacts in Spanish
+
+# Per-artifact rules (optional)
+# Add custom rules for specific artifacts.
+# Example:
+#   rules:
+#     proposal:
+#       - Keep proposals under 500 words
+#       - Always state what is out of scope
+#     tasks:
+#       - Break tasks into chunks of max 2 hours
+
+# Per-operation guidance (optional)
+# Add advisory guidance for how apply and archive work should be conducted.
+# This is separate from artifact rules above.
+# Example:
+#   operations:
+#     apply:
+#       guidance:
+#         - Keep test summaries concise
+#     archive:
+#       guidance:
+#         - Summarize the archive outcome before finishing

@@ -1,0 +1,8 @@
+{
+  "meter": "AA:BB:CC:DD:EE:FF",
+  "capturedAt": "2026-10-08T22:07:45Z",
+  "manufacturerData": "6909aabbccddeeff0000050328",
+  "serviceDataFD3D": "770064",
+  "display": { "temperatureC": -3.5, "humidityPercent": 40, "batteryPercent": 100 },
+  "note": "Synthetic. The sign bit is clear, so the temperature is negative. Derived from the captured layout."
+}
